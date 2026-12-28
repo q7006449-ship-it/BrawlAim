@@ -32,10 +32,10 @@ jobs:
 
       - name: Build APK
         run: |
-          gradle -p source/BrawlAim/BrawlAim assembleDebug
+          gradle -p source/BrawlAim assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: BrawlAim-APK
-          path: source/BrawlAim/BrawlAim/app/build/outputs/apk/debug/*.apk
+          path: source/BrawlAim/app/build/outputs/apk/debug/*.apk
